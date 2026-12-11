@@ -1,0 +1,19 @@
+{
+  "title": "Groups",
+  "newGroup": "New group",
+  "groupNamePlaceholder": "Group name",
+  "create": "Create",
+  "cancel": "Cancel",
+  "rename": "Rename",
+  "save": "Save",
+  "delete": "Delete",
+  "deleteConfirm": "Delete this group? Spaces return to Ungrouped.",
+  "chooseColor": "Group color",
+  "moveTo": "Move to a group",
+  "ungrouped": "Ungrouped",
+  "noSpaces": "No open spaces",
+  "noGroups": "No groups yet. Create the first one with +.",
+  "nameRequired": "Enter a name for the group.",
+  "duplicateName": "A group with this name already exists.",
+  "currentGroup": "current group"
+}

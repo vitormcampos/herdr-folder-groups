@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Herdr Folder Groups",
+  "overlay": { "kind": "dialog", "width": 420, "height": 560 },
+  "palette": [
+    { "title": "Folder groups", "command": "mod.open", "args": { "name": "herdr-folder-groups" }, "words": "grupos pastas spaces organizar groups folders" }
+  ]
+}
